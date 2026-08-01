@@ -1,0 +1,14 @@
+# Environments
+venv/
+env/
+
+# Database
+*.db
+smartpass.db
+
+# Cache
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
